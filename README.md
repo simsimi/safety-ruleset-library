@@ -1,3 +1,12 @@
+
+
+# 📌 We welcome project contributors and ⭐️
+
+
+
+
+
+
 # Safety Ruleset Library
 
 사용자의 발화를 분석해 위험상황을 포착하는 **위험발화 판별 테스트 도구**다. 발화 테스트셋을 단계별로 판정하고, 전체·라벨별 지표를 리포트로 낸다.
